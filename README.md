@@ -1,8 +1,8 @@
+<p align="right"><strong>中文</strong> | <a href="./README.en.md">English</a></p>
+
 # FlowBoard · 单文件协作白板
 
 > 一个 **零依赖、单文件、可直接双击打开** 的 Miro 风格无限画布白板。原生 HTML + CSS + JavaScript（Canvas 2D），无任何构建步骤、无第三方库，移动端与桌面端通用。
-
-[English documentation → README.en.md](./README.en.md)
 
 ---
 

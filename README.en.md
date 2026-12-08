@@ -1,8 +1,8 @@
+<p align="right"><a href="./README.md">中文</a> | <strong>English</strong></p>
+
 # FlowBoard · Single-file Collaborative Whiteboard
 
 > A **zero-dependency, single-file, double-click-to-run** Miro-style infinite-canvas whiteboard. Pure HTML + CSS + JavaScript (Canvas 2D) — no build step, no third-party libraries, works on both mobile and desktop.
-
-[中文文档 → README.md](./README.md)
 
 ---
 
